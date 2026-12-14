@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "A Unified Deployment-Readiness Protocol for Lightweight Network Intrusion Detection"
+type: software
+authors:
+- {family-names: "Alasmari", given-names: "Abdulrahman", orcid: "https://orcid.org/0009-0000-3354-5371", affiliation: "Taif University"}
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+repository-code: "https://github.com/A-alasmari/NIDS-Deployment-Readiness"
+keywords: ["network intrusion detection", "cross-dataset generalization", "open-set recognition", "calibration"]
