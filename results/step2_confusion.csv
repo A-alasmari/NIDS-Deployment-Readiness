@@ -1,0 +1,6 @@
+,pred Benign,pred DoS,pred DDoS,pred BruteForce,pred WebAttack,pred PortScan
+true Benign,10024196,7621,52,129,62685,469
+true DoS,167050,29201,0,0,46,61
+true DDoS,775603,0,0,0,0,0
+true BruteForce,94042,0,0,0,0,59
+true WebAttack,865,0,0,0,0,0

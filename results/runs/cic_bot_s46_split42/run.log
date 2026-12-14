@@ -1,0 +1,20 @@
+[cic_bot_s46_split42] pair=cic unknown=['Bot'] seed=46 split_seed=42 drop=['Dst Port']
+  train/val/test 1,747,189/374,398/374,398 | source unknown 1,948 | target 11,306,614
+  epoch  1 val macro-F1 0.9759 (11s)
+  epoch  2 val macro-F1 0.9806 (10s)
+  epoch  3 val macro-F1 0.9776 (10s)
+  epoch  4 val macro-F1 0.9812 (11s)
+  epoch  5 val macro-F1 0.9834 (11s)
+  epoch  6 val macro-F1 0.9833 (11s)
+  epoch  7 val macro-F1 0.9850 (10s)
+  epoch  8 val macro-F1 0.9851 (11s)
+  epoch  9 val macro-F1 0.9852 (10s)
+  epoch 10 val macro-F1 0.9857 (11s)
+  epoch 11 val macro-F1 0.9854 (10s)
+  epoch 12 val macro-F1 0.9857 (10s)
+  epoch 13 val macro-F1 0.9854 (10s)
+  epoch 14 val macro-F1 0.9845 (10s)
+  in-distribution  C1 0.9870  C2 0.0015  C3 0.0005  -> 2/3 (moderate)
+  single stress    C1 0.2399  C2 0.0015  C3 0.0932  -> 0/3 (moderate)
+  joint stress     C1 0.2399  C2 0.0035  C3 0.1048  -> 0/3 (moderate)
+  T=0.990  oracle T=6.499  runtime 262s

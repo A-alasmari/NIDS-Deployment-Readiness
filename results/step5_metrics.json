@@ -1,0 +1,89 @@
+{
+ "thresholds": {
+  "lenient": {
+   "C1": 0.7,
+   "C2": 0.3,
+   "C3": 0.1
+  },
+  "moderate": {
+   "C1": 0.8,
+   "C2": 0.5,
+   "C3": 0.05
+  },
+  "strict": {
+   "C1": 0.9,
+   "C2": 0.8,
+   "C3": 0.02
+  }
+ },
+ "higher_is_better": {
+  "C1": true,
+  "C2": true,
+  "C3": false
+ },
+ "names": {
+  "C1": "Cross-dataset (macro-F1)",
+  "C2": "Open-set (unknown rejection)",
+  "C3": "Calibration (ECE)"
+ },
+ "values": {
+  "in-distribution": {
+   "C1": 0.9875158750606182,
+   "C2": 0.004106776180698152,
+   "C3": 0.00017786723013040785
+  },
+  "single stress": {
+   "C1": 0.23961277643488915,
+   "C2": 0.004106776180698152,
+   "C3": 0.09494840590320662
+  },
+  "joint stress": {
+   "C1": 0.23961277643488915,
+   "C2": 0.003535475836302626,
+   "C3": 0.10651785956299019
+  }
+ },
+ "breakeven_joint": {
+  "C1": 0.23961277643488915,
+  "C2": 0.003535475836302626,
+  "C3": 0.10651785956299019
+ },
+ "verdicts": {
+  "lenient|in-distribution": {
+   "passed": 2,
+   "joint_pass": false
+  },
+  "lenient|single stress": {
+   "passed": 1,
+   "joint_pass": false
+  },
+  "lenient|joint stress": {
+   "passed": 0,
+   "joint_pass": false
+  },
+  "moderate|in-distribution": {
+   "passed": 2,
+   "joint_pass": false
+  },
+  "moderate|single stress": {
+   "passed": 0,
+   "joint_pass": false
+  },
+  "moderate|joint stress": {
+   "passed": 0,
+   "joint_pass": false
+  },
+  "strict|in-distribution": {
+   "passed": 2,
+   "joint_pass": false
+  },
+  "strict|single stress": {
+   "passed": 0,
+   "joint_pass": false
+  },
+  "strict|joint stress": {
+   "passed": 0,
+   "joint_pass": false
+  }
+ }
+}

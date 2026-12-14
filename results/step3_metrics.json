@@ -1,0 +1,70 @@
+{
+ "unknown_families": [
+  "Bot"
+ ],
+ "tpr_known": 0.95,
+ "thresholds": {
+  "msp": 0.994248934744823,
+  "energy": 4.728447628798427
+ },
+ "A_in_distribution_2017": {
+  "n_known": 374398,
+  "n_unknown": 1948,
+  "msp": {
+   "auroc_known_vs_unknown": 0.6608011449136697,
+   "fpr@95tpr": 0.997946611909651,
+   "unknown_rejection_rate": 0.002053388090349076,
+   "unknown_misclassified_as_known": 0.997946611909651,
+   "unknown_accepted_as_benign": 0.997946611909651,
+   "unknown_accepted_as_attack": 0.0,
+   "known_false_rejection_rate": 0.05075080529276332,
+   "open_set_macro_f1": 0.7372153994645332,
+   "unknown_accepted_breakdown": {
+    "Benign": 1944
+   }
+  },
+  "energy": {
+   "auroc_known_vs_unknown": 0.7931886189194419,
+   "fpr@95tpr": 0.9958932238193019,
+   "unknown_rejection_rate": 0.004106776180698152,
+   "unknown_misclassified_as_known": 0.9958932238193019,
+   "unknown_accepted_as_benign": 0.9958932238193019,
+   "unknown_accepted_as_attack": 0.0,
+   "known_false_rejection_rate": 0.049978899459933016,
+   "open_set_macro_f1": 0.8241193140990496,
+   "unknown_accepted_breakdown": {
+    "Benign": 1940
+   }
+  }
+ },
+ "B_cross_dataset_2018": {
+  "n_known": 11162079,
+  "n_unknown": 144535,
+  "msp": {
+   "auroc_known_vs_unknown": 0.13543950200794042,
+   "fpr@95tpr": 0.9999031376483205,
+   "unknown_rejection_rate": 6.918739405680285e-06,
+   "unknown_misclassified_as_known": 0.9999930812605943,
+   "unknown_accepted_as_benign": 0.9999930812605943,
+   "unknown_accepted_as_attack": 0.0,
+   "known_false_rejection_rate": 0.02617254366323693,
+   "open_set_macro_f1": 0.18156520228733866,
+   "unknown_accepted_breakdown": {
+    "Benign": 144534
+   }
+  },
+  "energy": {
+   "auroc_known_vs_unknown": 0.08915026297418913,
+   "fpr@95tpr": 1.0,
+   "unknown_rejection_rate": 0.003535475836302626,
+   "unknown_misclassified_as_known": 0.9964645241636974,
+   "unknown_accepted_as_benign": 0.9964645241636974,
+   "unknown_accepted_as_attack": 0.0,
+   "known_false_rejection_rate": 0.12381510648688296,
+   "open_set_macro_f1": 0.1788061759240922,
+   "unknown_accepted_breakdown": {
+    "Benign": 144024
+   }
+  }
+ }
+}

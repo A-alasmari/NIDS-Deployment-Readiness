@@ -1,0 +1,68 @@
+{
+ "target": "cic2018",
+ "temperature": 0.99738400356519,
+ "metrics": {
+  "accuracy": 0.9006742381952323,
+  "macro_f1": 0.23961277643488915,
+  "ece": 0.09494840590320662,
+  "brier": 0.19388417829676402,
+  "nll": 1.5874341759535355,
+  "aurc": 0.08340686619338754,
+  "risk@90cov": 0.0632832072716247,
+  "risk@95cov": 0.08917749342324195,
+  "auroc_ovr_macro": 0.6838613987779807,
+  "binary_auroc": 0.5641610482453311,
+  "binary_detection_rate": 0.027524844717586115,
+  "binary_false_positive_rate": 0.007028720320407261
+ },
+ "per_class": {
+  "Benign": {
+   "precision": 0.9062029572881557,
+   "recall": 0.9929712796795928,
+   "f1-score": 0.9476050092007774,
+   "support": 10095152.0
+  },
+  "DoS": {
+   "precision": 0.7930313399598067,
+   "recall": 0.14871306491204841,
+   "f1-score": 0.2504588729736684,
+   "support": 196358.0
+  },
+  "DDoS": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1-score": 0.0,
+   "support": 775603.0
+  },
+  "BruteForce": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1-score": 0.0,
+   "support": 94101.0
+  },
+  "WebAttack": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1-score": 0.0,
+   "support": 865.0
+  },
+  "micro avg": {
+   "precision": 0.9007217674342762,
+   "recall": 0.9006742381952323,
+   "f1-score": 0.9006980021877327,
+   "support": 11162079.0
+  },
+  "macro avg": {
+   "precision": 0.3398468594495925,
+   "recall": 0.22833686891832822,
+   "f1-score": 0.23961277643488915,
+   "support": 11162079.0
+  },
+  "weighted avg": {
+   "precision": 0.833534204920541,
+   "recall": 0.9006742381952323,
+   "f1-score": 0.8614341653756983,
+   "support": 11162079.0
+  }
+ }
+}

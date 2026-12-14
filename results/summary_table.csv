@@ -1,0 +1,16 @@
+﻿group,runs,regime,C1,C2,C3,joint pass (lenient),joint pass (moderate),joint pass (strict)
+"Pair 1, Bot withheld",5,in-distribution,0.9867 ± 0.0021,0.0015 ± 0.0021,0.0003 ± 0.0001,0/5,0/5,0/5
+"Pair 1, Bot withheld",5,single stress,0.2363 ± 0.0065,0.0015 ± 0.0021,0.0962 ± 0.0023,0/5,0/5,0/5
+"Pair 1, Bot withheld",5,joint stress,0.2363 ± 0.0065,0.0014 ± 0.0019,0.1078 ± 0.0022,0/5,0/5,0/5
+"Pair 1, DDoS withheld",5,in-distribution,0.9180 ± 0.0056,0.4513 ± 0.1178,0.0005 ± 0.0002,5/5,2/5,0/5
+"Pair 1, DDoS withheld",5,single stress,0.2389 ± 0.0060,0.4513 ± 0.1178,0.2419 ± 0.0060,0/5,0/5,0/5
+"Pair 1, DDoS withheld",5,joint stress,0.2389 ± 0.0060,0.1397 ± 0.1811,0.1113 ± 0.0037,0/5,0/5,0/5
+"Pair 1, Bot, Dst Port kept",1,in-distribution,0.9926 ± 0.0000,0.0000 ± 0.0000,0.0003 ± 0.0000,0/1,0/1,0/1
+"Pair 1, Bot, Dst Port kept",1,single stress,0.4354 ± 0.0000,0.0000 ± 0.0000,0.0851 ± 0.0000,0/1,0/1,0/1
+"Pair 1, Bot, Dst Port kept",1,joint stress,0.4354 ± 0.0000,0.0000 ± 0.0000,0.0968 ± 0.0000,0/1,0/1,0/1
+"Pair 1, Bot, deep ensemble (5)",1,in-distribution,0.9877 ± 0.0000,0.0041 ± 0.0000,0.0004 ± 0.0000,0/1,0/1,0/1
+"Pair 1, Bot, deep ensemble (5)",1,single stress,0.2379 ± 0.0000,0.0041 ± 0.0000,0.0953 ± 0.0000,0/1,0/1,0/1
+"Pair 1, Bot, deep ensemble (5)",1,joint stress,0.2379 ± 0.0000,0.0035 ± 0.0000,0.1069 ± 0.0000,0/1,0/1,0/1
+"Pair 2, DDoS withheld",3,in-distribution,0.7910 ± 0.0029,0.6089 ± 0.1889,0.0022 ± 0.0009,3/3,0/3,0/3
+"Pair 2, DDoS withheld",3,single stress,0.2409 ± 0.0028,0.6089 ± 0.1889,0.2661 ± 0.0019,0/3,0/3,0/3
+"Pair 2, DDoS withheld",3,joint stress,0.2409 ± 0.0028,0.0013 ± 0.0022,0.1459 ± 0.0143,0/3,0/3,0/3

@@ -1,0 +1,14 @@
+[cic_ddos_s42] pair=cic unknown=['DDoS'] seed=42 split_seed=42 drop=['Dst Port']
+  train/val/test 1,658,943/355,488/355,488 | source unknown 128,014 | target 11,306,614
+  epoch  1 val macro-F1 0.8970 (11s)
+  epoch  2 val macro-F1 0.8992 (11s)
+  epoch  3 val macro-F1 0.9055 (11s)
+  epoch  4 val macro-F1 0.9177 (10s)
+  epoch  5 val macro-F1 0.9143 (11s)
+  epoch  6 val macro-F1 0.9145 (11s)
+  epoch  7 val macro-F1 0.9150 (10s)
+  epoch  8 val macro-F1 0.9150 (10s)
+  in-distribution  C1 0.9190  C2 0.4564  C3 0.0004  -> 2/3 (moderate)
+  single stress    C1 0.2305  C2 0.4564  C3 0.2404  -> 0/3 (moderate)
+  joint stress     C1 0.2305  C2 0.0004  C3 0.1123  -> 0/3 (moderate)
+  T=1.079  oracle T=2.830  runtime 203s

@@ -1,0 +1,465 @@
+{
+ "source_test": {
+  "n": 374398,
+  "accuracy": 0.998084925667338,
+  "macro_f1": 0.9875158750606182,
+  "per_class_f1": {
+   "Benign": 0.9988626181019075,
+   "DoS": 0.9923898071625344,
+   "DDoS": 0.9993232339007757,
+   "BruteForce": 0.9796823051348356,
+   "WebAttack": 0.9614147909967846,
+   "PortScan": 0.9934224950668713
+  },
+  "auroc_ovr_macro": 0.9998195805945582,
+  "binary_detection_rate": 0.9950282414764234,
+  "binary_false_positive_rate": 0.001257885915216559,
+  "binary_auroc": 0.9999147226934049
+ },
+ "target_known": {
+  "n": 11162079,
+  "accuracy": 0.9006742381952323,
+  "macro_f1": 0.23961277643488915,
+  "per_class_f1": {
+   "Benign": 0.9476050092007774,
+   "DoS": 0.2504588729736684,
+   "DDoS": 0.0,
+   "BruteForce": 0.0,
+   "WebAttack": 0.0
+  },
+  "auroc_ovr_macro": 0.6838613987779807,
+  "binary_detection_rate": 0.027524844717586115,
+  "binary_false_positive_rate": 0.007028720320407261,
+  "binary_auroc": 0.5641610482453311
+ },
+ "open_set": {
+  "A": {
+   "n_known": 374398,
+   "n_unknown": 1948,
+   "msp": {
+    "auroc_known_vs_unknown": 0.6608011449136697,
+    "tpr95": {
+     "unknown_rejection_rate": 0.002053388090349076,
+     "unknown_accepted_as_benign": 0.997946611909651,
+     "unknown_accepted_as_attack": 0.0,
+     "known_false_rejection_rate": 0.05075080529276332,
+     "open_set_macro_f1": 0.7372153994645332
+    },
+    "tpr90": {
+     "unknown_rejection_rate": 0.004106776180698152,
+     "unknown_accepted_as_benign": 0.9958932238193019,
+     "unknown_accepted_as_attack": 0.0,
+     "known_false_rejection_rate": 0.10036111304013376,
+     "open_set_macro_f1": 0.5678841766143659
+    }
+   },
+   "energy": {
+    "auroc_known_vs_unknown": 0.7931886189194419,
+    "tpr95": {
+     "unknown_rejection_rate": 0.004106776180698152,
+     "unknown_accepted_as_benign": 0.9958932238193019,
+     "unknown_accepted_as_attack": 0.0,
+     "known_false_rejection_rate": 0.049978899459933016,
+     "open_set_macro_f1": 0.8241193140990496
+    },
+    "tpr90": {
+     "unknown_rejection_rate": 0.2510266940451745,
+     "unknown_accepted_as_benign": 0.7489733059548255,
+     "unknown_accepted_as_attack": 0.0,
+     "known_false_rejection_rate": 0.10054273794197618,
+     "open_set_macro_f1": 0.6546325806408769
+    }
+   }
+  },
+  "B": {
+   "n_known": 11162079,
+   "n_unknown": 144535,
+   "msp": {
+    "auroc_known_vs_unknown": 0.13543950200794042,
+    "tpr95": {
+     "unknown_rejection_rate": 6.918739405680285e-06,
+     "unknown_accepted_as_benign": 0.9999930812605943,
+     "unknown_accepted_as_attack": 0.0,
+     "known_false_rejection_rate": 0.02617254366323693,
+     "open_set_macro_f1": 0.18156520228733866
+    },
+    "tpr90": {
+     "unknown_rejection_rate": 0.004289618431521777,
+     "unknown_accepted_as_benign": 0.9957103815684782,
+     "unknown_accepted_as_attack": 0.0,
+     "known_false_rejection_rate": 0.12063935401281428,
+     "open_set_macro_f1": 0.1576473813326926
+    }
+   },
+   "energy": {
+    "auroc_known_vs_unknown": 0.08915026297418913,
+    "tpr95": {
+     "unknown_rejection_rate": 0.003535475836302626,
+     "unknown_accepted_as_benign": 0.9964645241636974,
+     "unknown_accepted_as_attack": 0.0,
+     "known_false_rejection_rate": 0.12381510648688296,
+     "open_set_macro_f1": 0.1788061759240922
+    },
+    "tpr90": {
+     "unknown_rejection_rate": 0.008385512159684505,
+     "unknown_accepted_as_benign": 0.9916144878403155,
+     "unknown_accepted_as_attack": 0.0,
+     "known_false_rejection_rate": 0.17762031607194323,
+     "open_set_macro_f1": 0.17370002036291765
+    }
+   }
+  }
+ },
+ "stress": {
+  "S0": {
+   "n": 374398,
+   "n_unknown": 0,
+   "accuracy": 0.998084925667338,
+   "mean_confidence": 0.9981885099088127,
+   "overconfidence_gap": 0.00010358424147471901,
+   "ece": 0.00017786723013040785,
+   "brier": 0.0032756911834367314,
+   "aurc": 2.3920388724269778e-05,
+   "risk@90cov": 1.1870880433524553e-05,
+   "risk@95cov": 5.3418953607044555e-05,
+   "confident_error_share": 0.05578800557880056,
+   "deploy_coverage": 0.9492491947072367,
+   "deploy_selective_risk": 5.346134041649198e-05
+  },
+  "S1": {
+   "n": 11162079,
+   "n_unknown": 0,
+   "accuracy": 0.9006742381952323,
+   "mean_confidence": 0.9951080710555162,
+   "overconfidence_gap": 0.09443383286028395,
+   "ece": 0.09494840590320662,
+   "brier": 0.19388417829676402,
+   "aurc": 0.08340686619338754,
+   "risk@90cov": 0.0632832072716247,
+   "risk@95cov": 0.08917749342324195,
+   "confident_error_share": 0.9153977425447514,
+   "deploy_coverage": 0.973827456336763,
+   "deploy_selective_risk": 0.09238892692958074
+  },
+  "S2": {
+   "n": 376346,
+   "n_unknown": 1948,
+   "accuracy": 0.9929187502989271,
+   "mean_confidence": 0.9981976984921389,
+   "overconfidence_gap": 0.005278948193211841,
+   "ece": 0.005288935383765539,
+   "brier": 0.008434452490742836,
+   "aurc": 0.0026366024269969222,
+   "risk@90cov": 0.00573938921561681,
+   "risk@95cov": 0.005490463710636063,
+   "confident_error_share": 0.7452157598499062,
+   "deploy_coverage": 0.9495012568221796,
+   "deploy_selective_risk": 0.005493352288150534
+  },
+  "S3": {
+   "n": 11306614,
+   "n_unknown": 144535,
+   "accuracy": 0.8891607160198447,
+   "mean_confidence": 0.99517058044332,
+   "overconfidence_gap": 0.10600986442347526,
+   "ece": 0.10651785956299019,
+   "brier": 0.20418888845188748,
+   "aurc": 0.10775719640560982,
+   "risk@90cov": 0.0764459112576489,
+   "risk@95cov": 0.10096697936671341,
+   "confident_error_share": 0.925155021037857,
+   "deploy_coverage": 0.974161937428836,
+   "deploy_selective_risk": 0.10429877126213846
+  }
+ },
+ "criteria": {
+  "tpr95": {
+   "in-distribution": {
+    "C1": 0.9875158750606182,
+    "C2": 0.004106776180698152,
+    "C3": 0.00017786723013040785
+   },
+   "single stress": {
+    "C1": 0.23961277643488915,
+    "C2": 0.004106776180698152,
+    "C3": 0.09494840590320662
+   },
+   "joint stress": {
+    "C1": 0.23961277643488915,
+    "C2": 0.003535475836302626,
+    "C3": 0.10651785956299019
+   }
+  },
+  "tpr90": {
+   "in-distribution": {
+    "C1": 0.9875158750606182,
+    "C2": 0.2510266940451745,
+    "C3": 0.00017786723013040785
+   },
+   "single stress": {
+    "C1": 0.23961277643488915,
+    "C2": 0.2510266940451745,
+    "C3": 0.09494840590320662
+   },
+   "joint stress": {
+    "C1": 0.23961277643488915,
+    "C2": 0.008385512159684505,
+    "C3": 0.10651785956299019
+   }
+  }
+ },
+ "criteria_msp_interpretation": {
+  "in-distribution": {
+   "C1": 0.9875158750606182,
+   "C2": 0.002053388090349076,
+   "C3": 0.00017786723013040785
+  },
+  "single stress": {
+   "C1": 0.23961277643488915,
+   "C2": 0.002053388090349076,
+   "C3": 0.09494840590320662
+  },
+  "joint stress": {
+   "C1": 0.23961277643488915,
+   "C2": 6.918739405680285e-06,
+   "C3": 0.10651785956299019
+  }
+ },
+ "verdicts": {
+  "tpr95": {
+   "lenient|in-distribution": {
+    "pass": {
+     "C1": true,
+     "C2": false,
+     "C3": true
+    },
+    "passed": 2,
+    "joint_pass": false
+   },
+   "lenient|single stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": true
+    },
+    "passed": 1,
+    "joint_pass": false
+   },
+   "lenient|joint stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   },
+   "moderate|in-distribution": {
+    "pass": {
+     "C1": true,
+     "C2": false,
+     "C3": true
+    },
+    "passed": 2,
+    "joint_pass": false
+   },
+   "moderate|single stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   },
+   "moderate|joint stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   },
+   "strict|in-distribution": {
+    "pass": {
+     "C1": true,
+     "C2": false,
+     "C3": true
+    },
+    "passed": 2,
+    "joint_pass": false
+   },
+   "strict|single stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   },
+   "strict|joint stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   }
+  },
+  "tpr90": {
+   "lenient|in-distribution": {
+    "pass": {
+     "C1": true,
+     "C2": false,
+     "C3": true
+    },
+    "passed": 2,
+    "joint_pass": false
+   },
+   "lenient|single stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": true
+    },
+    "passed": 1,
+    "joint_pass": false
+   },
+   "lenient|joint stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   },
+   "moderate|in-distribution": {
+    "pass": {
+     "C1": true,
+     "C2": false,
+     "C3": true
+    },
+    "passed": 2,
+    "joint_pass": false
+   },
+   "moderate|single stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   },
+   "moderate|joint stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   },
+   "strict|in-distribution": {
+    "pass": {
+     "C1": true,
+     "C2": false,
+     "C3": true
+    },
+    "passed": 2,
+    "joint_pass": false
+   },
+   "strict|single stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   },
+   "strict|joint stress": {
+    "pass": {
+     "C1": false,
+     "C2": false,
+     "C3": false
+    },
+    "passed": 0,
+    "joint_pass": false
+   }
+  }
+ },
+ "diagnostic_oracle_T": {
+  "T": 7.747572169865038,
+  "S1": {
+   "n": 11162079,
+   "n_unknown": 0,
+   "accuracy": 0.9006742381952323,
+   "mean_confidence": 0.7246450121889392,
+   "overconfidence_gap": -0.17602922600629312,
+   "ece": 0.2626880050855673,
+   "brier": 0.2563992158759971,
+   "aurc": 0.08663612777772406,
+   "risk@90cov": 0.06342376251657357,
+   "risk@95cov": 0.08693729597274605,
+   "confident_error_share": 0.4112991822722837,
+   "deploy_coverage": 0.2555728193645646,
+   "deploy_selective_risk": 0.15984721971000349
+  },
+  "S3": {
+   "n": 11306614,
+   "n_unknown": 144535,
+   "accuracy": 0.8891607160198447,
+   "mean_confidence": 0.7281008841423529,
+   "overconfidence_gap": -0.16105983187749184,
+   "ece": 0.27194775575297814,
+   "brier": 0.2658148202104885,
+   "aurc": 0.11139939701395275,
+   "risk@90cov": 0.07671890780155874,
+   "risk@95cov": 0.09927099963095685,
+   "confident_error_share": 0.47797867408437644,
+   "deploy_coverage": 0.2649542117560571,
+   "deploy_selective_risk": 0.1999546021260225
+  }
+ },
+ "tag": "cic_bot_s42",
+ "pair": "cic",
+ "source": "cic2017",
+ "target": "cic2018",
+ "unknown": [
+  "Bot"
+ ],
+ "classes": [
+  "Benign",
+  "DoS",
+  "DDoS",
+  "BruteForce",
+  "WebAttack",
+  "PortScan"
+ ],
+ "seed": 42,
+ "dropped_features": [
+  "Dst Port"
+ ],
+ "n_features": 68,
+ "temperature": 0.99738400356519,
+ "rejection_thresholds": {
+  "0.95": {
+   "msp": 0.994248934744823,
+   "energy": 4.728447628798427
+  },
+  "0.9": {
+   "msp": 0.9998911195446379,
+   "energy": 5.467241660972371
+  }
+ },
+ "training": {
+  "epochs_run": 17,
+  "best_val_macro_f1": 0.9857314411243966
+ },
+ "runtime_s": 307.5
+}
